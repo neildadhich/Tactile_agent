@@ -1,3 +1,7 @@
+# Secrets
+google_key/
+
+# Bytecode / extensions
 __pycache__/
 *.py[cod]
 *.so
