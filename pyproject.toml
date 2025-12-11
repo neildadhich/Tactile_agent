@@ -1,0 +1,79 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "braille-accessibility-agent"
+version = "1.0.0"
+description = "AI-powered textbook accessibility conversion agent using Gemini Pro Vision"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Accessibility Agent"}
+]
+keywords = [
+    "accessibility",
+    "braille",
+    "vision-impaired",
+    "gemini",
+    "ai",
+    "tactile-graphics",
+    "audio-description",
+    "universal-design"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Education",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Education",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Text Processing :: Markup",
+]
+dependencies = [
+    "google-generativeai>=0.8.0",
+    "PyMuPDF>=1.24.0",
+    "Pillow>=10.0.0",
+    "click>=8.1.0",
+    "rich>=13.0.0",
+    "python-dotenv>=1.0.0",
+    "svgwrite>=1.4.3",
+    "lxml>=4.9.0",
+]
+
+[project.optional-dependencies]
+tts = ["pyttsx3>=2.90"]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+    "black>=23.0.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+braille = "src.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/yourusername/braille-accessibility-agent"
+Documentation = "https://github.com/yourusername/braille-accessibility-agent#readme"
+Issues = "https://github.com/yourusername/braille-accessibility-agent/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.black]
+line-length = 100
+target-version = ['py310', 'py311', 'py312']
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "W", "I", "N", "UP", "B"]
+ignore = ["E501"]
+

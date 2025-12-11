@@ -1,0 +1,30 @@
+# Accessibility Agent - Dependencies
+
+# AI APIs (Gemini & OpenAI)
+google-generativeai>=0.8.0
+openai>=1.0.0
+
+# TTS (Google Cloud Text-to-Speech)
+google-cloud-texttospeech>=2.14.0
+pydub>=0.25.0  # For audio concatenation
+
+# HTTP Requests
+requests>=2.31.0
+
+# PDF Processing
+PyMuPDF>=1.24.0
+pdf2image>=1.17.0
+Pillow>=10.0.0
+
+# CLI & Utilities
+click>=8.1.0
+rich>=13.0.0
+python-dotenv>=1.0.0
+
+# SVG Validation & Processing
+svgwrite>=1.4.3
+lxml>=4.9.0
+
+# Async support
+aiofiles>=23.0.0
+

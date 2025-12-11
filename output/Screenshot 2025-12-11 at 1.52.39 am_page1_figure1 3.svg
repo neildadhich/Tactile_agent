@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="350" viewBox="0 0 800 350">
+  <!-- White background for high contrast/printing -->
+  <rect x="0" y="0" width="800" height="350" fill="white"/>
+  
+  <!-- Orientation Marker: Top-Left, Solid Black Triangle -->
+  <polygon id="orientation-marker" points="10,10 40,10 10,40" fill="black"/>
+  
+  <!-- THE SUN: Massive arc on the left edge -->
+  <!-- Represented as a partial circle to suggest immense size relative to others -->
+  <path id="sun" d="M 0,50 A 200,200 0 0,1 0,300" fill="none" stroke="black" stroke-width="4"/>
+  <text x="20" y="175" font-family="Arial" font-size="16" fill="black" font-weight="bold">SUN</text>
+  
+  <!-- TERRESTRIAL PLANETS: Small circles -->
+  <!-- Mercury -->
+  <circle id="mercury" cx="80" cy="175" r="4" fill="none" stroke="black" stroke-width="2"/>
+  <line x1="80" y1="185" x2="80" y2="220" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="80" y="235" text-anchor="middle" font-family="Arial" font-size="12" fill="black">Merc</text>
+  
+  <!-- Venus -->
+  <circle id="venus" cx="120" cy="175" r="9" fill="none" stroke="black" stroke-width="2"/>
+  <line x1="120" y1="190" x2="120" y2="220" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="120" y="235" text-anchor="middle" font-family="Arial" font-size="12" fill="black">Ven</text>
+  
+  <!-- Earth -->
+  <circle id="earth" cx="160" cy="175" r="9" fill="none" stroke="black" stroke-width="2"/>
+  <line x1="160" y1="190" x2="160" y2="220" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="160" y="235" text-anchor="middle" font-family="Arial" font-size="12" fill="black">Earth</text>
+  
+  <!-- Mars -->
+  <circle id="mars" cx="200" cy="175" r="5" fill="none" stroke="black" stroke-width="2"/>
+  <line x1="200" y1="185" x2="200" y2="220" stroke="black" stroke-width="1" stroke-dasharray="2,2"/>
+  <text x="200" y="235" text-anchor="middle" font-family="Arial" font-size="12" fill="black">Mars</text>
+  
+  <!-- ASTEROID BELT INDICATOR (Optional simplified representation) -->
+  <line x1="230" y1="160" x2="230" y2="190" stroke="black" stroke-width="3" stroke-dasharray="1,4"/>
+  
+  <!-- GAS GIANTS: Large circles -->
+  <!-- Jupiter -->
+  <circle id="jupiter" cx="300" cy="175" r="45" fill="none" stroke="black" stroke-width="3"/>
+  <text x="300" y="250" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Jupiter</text>
+  
+  <!-- Saturn with Rings -->
+  <circle id="saturn-body" cx="430" cy="175" r="38" fill="none" stroke="black" stroke-width="3"/>
+  <!-- Rings represented as a flattened ellipse crossing the planet -->
+  <ellipse id="saturn-rings" cx="430" cy="175" rx="65" ry="12" fill="none" stroke="black" stroke-width="2"/>
+  <text x="430" y="250" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Saturn</text>
+  
+  <!-- ICE GIANTS: Medium circles -->
+  <!-- Uranus -->
+  <circle id="uranus" cx="550" cy="175" r="20" fill="none" stroke="black" stroke-width="3"/>
+  <text x="550" y="235" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Uranus</text>
+  
+  <!-- Neptune -->
+  <circle id="neptune" cx="620" cy="175" r="19" fill="none" stroke="black" stroke-width="3"/>
+  <text x="620" y="235" text-anchor="middle" font-family="Arial" font-size="14" fill="black">Neptune</text>
+  
+  <!-- DWARF PLANETS: Cluster of tiny dots -->
+  <circle id="pluto" cx="700" cy="175" r="2" fill="none" stroke="black" stroke-width="2"/>
+  <circle cx="710" cy="170" r="1" fill="black"/>
+  <circle cx="710" cy="180" r="1" fill="black"/>
+  <text x="705" y="235" text-anchor="middle" font-family="Arial" font-size="12" fill="black">Dwarfs</text>
+  
+</svg>

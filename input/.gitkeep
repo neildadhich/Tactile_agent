@@ -1,0 +1,8 @@
+# Drop your PDF or image files here for processing
+# 
+# Supported formats:
+#   - PDF (.pdf)
+#   - Images (.png, .jpg, .jpeg, .gif, .bmp, .tiff, .webp)
+#
+# Then run: python run.py
+

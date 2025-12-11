@@ -1,0 +1,11 @@
+# This directory will contain generated accessible content
+# Files are organized by source document name:
+#
+# output/
+#   document_page1_plan.md
+#   document_page1_audio_script.md
+#   document_page1_figure1.svg
+#   document_page1_braille.md
+#   document_page1_braille.txt
+#   document_page1_complete.md
+

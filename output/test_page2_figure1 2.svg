@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400">
+  <!-- White background -->
+  <rect x="0" y="0" width="800" height="400" fill="white"/>
+  
+  <!-- Orientation marker (solid black triangle, top-left) -->
+  <polygon id="orientation" points="10,10 40,10 10,40" fill="black"/>
+  
+  <!-- LEFT ELEMENT: Glass with Diaper -->
+  <!-- Glass Rim -->
+  <ellipse id="glass-rim" cx="200" cy="150" rx="60" ry="15" fill="none" stroke="black" stroke-width="4"/>
+  <!-- Glass Body (Sides) -->
+  <line x1="140" y1="150" x2="150" y2="280" stroke="black" stroke-width="4"/>
+  <line x1="260" y1="150" x2="250" y2="280" stroke="black" stroke-width="4"/>
+  <!-- Water Level -->
+  <ellipse cx="200" cy="170" rx="55" ry="12" fill="none" stroke="black" stroke-width="2" stroke-dasharray="5,5"/>
+  <!-- Diaper (covering bottom of glass) -->
+  <path id="diaper" d="M145,220 Q200,240 255,220 L250,280 Q200,290 150,280 Z" fill="none" stroke="black" stroke-width="4"/>
+  <!-- Diaper Tabs/Pins -->
+  <rect x="135" y="220" width="20" height="15" fill="none" stroke="black" stroke-width="3"/>
+  <rect x="245" y="220" width="20" height="15" fill="none" stroke="black" stroke-width="3"/>
+  
+  <!-- RIGHT ELEMENT: Pond with Old Face -->
+  <!-- Pond Outline -->
+  <path id="pond-outline" d="M450,150 Q500,100 600,120 Q750,100 780,200 Q750,350 600,340 Q450,350 420,250 Q400,180 450,150 Z" fill="none" stroke="black" stroke-width="4"/>
+  
+  <!-- Face Details inside Pond -->
+  <!-- Glasses/Eyes -->
+  <circle cx="550" cy="200" r="25" fill="none" stroke="black" stroke-width="3"/>
+  <circle cx="650" cy="200" r="25" fill="none" stroke="black" stroke-width="3"/>
+  <line x1="575" y1="200" x2="625" y2="200" stroke="black" stroke-width="3"/> <!-- Bridge of glasses -->
+  <!-- Nose -->
+  <path d="M600,200 L590,250 L610,250" fill="none" stroke="black" stroke-width="3"/>
+  <!-- Mustache -->
+  <path d="M560,270 Q600,260 640,270" fill="none" stroke="black" stroke-width="3"/>
+  <!-- Bald Head Outline (Top) -->
+  <path d="M520,180 Q600,130 680,180" fill="none" stroke="black" stroke-width="2"/>
+
+  <!-- LABELS -->
+  <text x="200" y="330" text-anchor="middle" font-size="24" fill="black" font-family="Arial">GLASS WITH DIAPER</text>
+  <text x="600" y="380" text-anchor="middle" font-size="24" fill="black" font-family="Arial">POND WITH OLD FACE</text>
+</svg>
